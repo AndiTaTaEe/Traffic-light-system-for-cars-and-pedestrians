@@ -1,0 +1,22 @@
+# Lattice Diamond build and implementation directories
+# (Contains generated netlists, map reports, bitstreams, etc.)
+impl1/
+*.dir/
+
+# Simulator generated files and directories (ModelSim/Questa, etc.)
+work/
+*.wlf
+transcript
+
+# Backup and temporary files
+*.bak
+*.tmp
+*.log
+
+# Lattice Diamond UI/Report states (Optional, usually auto-generated)
+reportview.xml
+promote.xml
+
+# OS generated files
+.DS_Store
+Thumbs.db
